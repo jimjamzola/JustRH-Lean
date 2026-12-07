@@ -4,11 +4,12 @@ import JustRHLean.Criterion
 /-!
 # JustRH, Section 4: the auxiliary field
 
-Statements of `prop:aux-field` and `prop:field-window`. `aux_field` is proved, through the
+`prop:aux-field` and the reduction of `prop:field-window`. `aux_field` is proved, through the
 coordinate description `aux_field_galois`: `E` sits inside `ℚ(ζ_N)`, `N = Mqd`, and `Gal(E/ℚ)` is
 computed by restricting `σ_a : ζ_N ↦ ζ_N^a`, using quadratic Gauss sums for `√-d` and `√-q`.
-`field_window` is still `sorry`. `field_window_of_inputs` proves its conclusion from the
-results of §5 that §4 cites (`Prop53Input`, `TrivialDecayInput`, `Stage1Input`, `Stage2Input`).
+`field_window` itself is stated and proved in `FieldWindow.lean`. `field_window_of_inputs` proves
+its conclusion from the results of §5 that §4 cites (`Prop53Input`, `TrivialDecayInput`,
+`Stage1Input`, `Stage2Input`).
 
 Conventions.
 * `n = 2^e`, `M = 4n`, `ζ_M = exp(2πi/M)`.
@@ -1250,25 +1251,16 @@ def Gprim {N : ℕ} [NeZero N] (χ : DirichletCharacter ℂ N) (y : ℝ) : ℂ :
 def IsLeastPowTwoExp (e : ℕ) (X : ℝ) : Prop :=
   X ≤ 2 ^ e ∧ ∀ e' < e, (2 : ℝ) ^ e' < X
 
-/-- JustRH §4, `prop:field-window`. -/
-theorem field_window (ε J : ℝ) (hε : 0 < ε) (hε' : ε < 1 / 52) (hJ : 1 < J) :
-    ∃ U₀ : ℝ, ∀ U ≥ U₀, ∃ q d : ℕ, ∃ (_ : Fact q.Prime) (_ : Fact d.Prime),
-      AuxPrimes q d ∧
-      (∀ y ∈ Set.Icc U (U ^ J),
-        ‖Geta (chiNeg q) y‖ ≤ y ^ (1 / 2 + ε) ∧
-        ‖Geta (chiNeg d) y‖ ≤ y ^ (1 / 2 + ε) ∧
-        ‖Geta (chiNegProd q d) y‖ ≤ y ^ (1 / 2 + ε)) ∧
-      ∀ x ∈ Set.Icc U (U ^ J), ∀ e : ℕ, IsLeastPowTwoExp e (x ^ (2 + 8 * ε)) →
-        ∀ ψ : AuxGal e →* ℂˣ, ∀ y : ℝ, Real.exp (x ^ (ε / 3)) / 3 ≤ y →
-          ‖Gprim (chiPsi q d e ψ) y‖ / y ≤ Real.exp (-(x ^ (ε / 8))) := by
-  sorry
+/-! JustRH §4, `prop:field-window` (Paper 1, Proposition 4.2): the theorem `JustRH.field_window` is
+stated and proved in `FieldWindow.lean`, with the statement that stood here. Its proof needs the
+modules that import this file, so the declaration moved there when its `sorry` was replaced. -/
 
 
 /-! ## `prop:field-window` from the cited inputs
 
 The definitions below state, as hypotheses, the results of §5 of the 297-page manuscript
 (commit `b50dae1`) that §4 invokes. `field_window_of_inputs` derives `prop:field-window` from
-them; `field_window` stays open until those inputs have Lean proofs. -/
+them; `FieldWindow.lean` proves the inputs in a scaled form and `field_window` itself. -/
 
 section FieldWindowInputs
 open Real Filter DirichletCharacter

@@ -1,4 +1,732 @@
 {
+  "Formalism/DefsOC.lean": {
+    "source": "3bbd95f2af8579c0e341eb2980ec0dd5bf68584f0adf7a1ab4065b655cba7d5d",
+    "result": "7a5971ab3c8efc6dc1880b6e2b5e2ba30b9268e1b1a9b8d1bc9ad352b2d3deba"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountA.lean": {
+    "source": "76a89a66cd5333a3ccc96482fe30d5739b13dedcefb40cece65e90ed104db96c",
+    "result": "2daec47d9bff5574f9507481c74930bd98d77793bc1c55fff285bda32c11f688"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountFinal.lean": {
+    "source": "dd5e6b18161e2e40b1ec8c955d3f3c6b3f7001920df65170d9cd8407ae0cc185",
+    "result": "bb64308069d3ace28172a206edd0727cee91307e81d01c994b19cbb55a3f1b41"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountOut.lean": {
+    "source": "653e732805df49d4585929e99fcf53a0565db9fe560c679da8dca77631395ac6",
+    "result": "fe443584562959903791e1ee80667bfa489b3fb510a2a4aed844c84e815879e1"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountSt.lean": {
+    "source": "8c5e4fd7618d0c52d762af0151b75ca0f37a9b97507525a3c68ffdedd2431186",
+    "result": "3575782fd26097f463e5ddea2bd72472be7db7f30b0f42402c2033136a662a16"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZAll.lean": {
+    "source": "682e0fc4791a75d11dc4e35aed0a6008fc599db38825f50d2332ef11e1e8a5a3",
+    "result": "28d712ca73be35eb6fc5456bb38d4ae48bf7ebdc70dcce5f53b20576ba771733"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZBlock.lean": {
+    "source": "baf647cd5d587edb1b36df0facd9e81b194a81d1ffe4d6866ecdaaf068b078bc",
+    "result": "c34d3b5e1ed5bc205cec43ab4aac247301b68af26f31b91ab878b34aacda7c7c"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZDefs.lean": {
+    "source": "830e04d639855a0b79081b10161a0ebafd2a257f726c1b30e0fd76eee2e966d1",
+    "result": "f1f1cbc11ad3620e413dd46f90218c3bfd7906c1799eaae083e3ad6cb529ad4d"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZDetect.lean": {
+    "source": "e59ff678e421c71682fc577679f29a048aa33aa884d1ee23711288b30c53f5ee",
+    "result": "769884f8c55a7e3611876e65c0ee08580bd3fb34b11af3c37c3e9c466c44f240"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZDual.lean": {
+    "source": "a3d1bcc8c28fc58f3813347bd00d8b43531d6717265e0dc1098b80ab42c7d452",
+    "result": "c18f4988f62ef9317867dc059dd33b14db9877cb755a5e8c15051c6c554b4612"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZFinal.lean": {
+    "source": "d1b3e107efc6f023b5c32445364d9289934e0618c26a1656fc350f61530207fc",
+    "result": "848281dbc1d9ac1066e86382d9e4deaa6fe5ad874fce372efc1793adf7057cfa"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZMoll.lean": {
+    "source": "0d23e54a14a89d975d14785c76d310b01e8e1070327a604fed1498b14b01af37",
+    "result": "c6054c1cd9a33d18e3c1d37b5ef1c1f5720e19663c3b8ae8c0162d7086c77374"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZNum.lean": {
+    "source": "ca4a4ad56d04bafb69a9f97bd21da6b706eee322c1d250c25ce262a8ff4cfaa9",
+    "result": "98d641d1866bc469940f83d7cb2cb1d96f4c1d611ad6bf118c7bd513a2377609"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZPair.lean": {
+    "source": "2bc182b7c27e6d8f7110240a86b2836b7f40b60a1619fb986fdb4f2d258ccb6c",
+    "result": "9850da980c0ca3a79121175a0b4823ac02fd94b3eb288c382909bd68ba7af414"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZTwist.lean": {
+    "source": "864285aee213020348c4af19c96242de92ffa09cd708a959f7b58ba2f7d5ac71",
+    "result": "83ae2e75d60c64eb9739619707cb1c192efb210c277213a8c2816728eb0e0bc0"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/DHFinish2Of.lean": {
+    "source": "1f584df27e736e5d69af9e56325c4f8c61cfba4b56f53d715fde405f4daba3a0",
+    "result": "e8f46d6653588305bea7079eb4cae3a232c368696bda840b435cec5b1dfe6332"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/DeuringHeilbronnFinishTuran.lean": {
+    "source": "fb2259e604f14e0ecd87ff8b436c9715f99cfa209147510b050f4671b6ee22c2",
+    "result": "c8088f847b9f5e58ea4cb4cc69395b5486bdb9be5961f1868b2509143b307b44"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/DeuringHeilbronnM.lean": {
+    "source": "c0de0ec90621331a4dd704f157df5f7e6388f030cc8f28a70cfeb883a254d358",
+    "result": "177d074003cb36594f2135462977615875bee787de8274cf2c8bb68b02aa387b"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/DyadicSizeLePowTwelveSecond.lean": {
+    "source": "7af5dd7f8fd8ebf13e5f717549c4d9a5196c84f2bc19c26839aed16e132965b4",
+    "result": "e6c5d04589019f2bb815b67bebf79df579be02e3c76c9da817148f491b8767af"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/ExceptionalCharacterBounds/ExcTerm.lean": {
+    "source": "a167fdc3f0b793b47c727a40c4198d0ef9919a79400940dfd548d6a8a06fc65c",
+    "result": "452666f0a870de03044af3b51432ca99dc2d204f5d25b8447aad8f774217709a"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/ExistsFarFromPoints.lean": {
+    "source": "551d95b3c8b4d671c45345a757e7d6ad0ddce33574d748bb8f71956f76b050ba",
+    "result": "f29645e1ae79c1f5a3703da0dfae81131f164d49dcf089e124193615d0da0389",
+    "edits": [
+      [
+        31,
+        1,
+        [
+          "        apply Finset.prod_le_prod₀\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/ExistsPowerSumLowerBound.lean": {
+    "source": "8e05c2b0fac7a80e3043ef16fa52e7aea6a6311bf15302e79a5128518e962152",
+    "result": "264667d617f2f0226a9861ab950b3b4eb59d293cd09d71b18dc214ad28493dfe"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/HDSucc.lean": {
+    "source": "cfb878c0b7cb8eabcb4948147b29d88095be8c98a499132c7364ad67644252d1",
+    "result": "ee047f74f721f2e8a0ec88fc7da9bc2f83e0ed7b8724bb57685873ba9cd80247"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqCount.lean": {
+    "source": "32819b24d58802f1de325eee8e498bf68e7d2bf8ee7a9652e5611e89390659dd",
+    "result": "9f7c69c77e2c84d51bc249e7edaf2cc7082f64c43bfa309adf3e665495af2114"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqDiagA.lean": {
+    "source": "edfa61b6b186f4c02013914c92896d5504734c19581b86dc901a0ef6cfa83ba8",
+    "result": "36dd2fa173edc9847a04ead8381e8a635cff6a3ca4780b8bd9a9d45fbabab452",
+    "edits": [
+      [
+        51,
+        1,
+        [
+          "          Real.log_le_log (by exact_mod_cast primorial_pos M) (by exact_mod_cast primorial_le_four_pow M)\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqDiagB.lean": {
+    "source": "4ba174273629dd73370c28f78d53595346a26c3d7022fd11009228eeba957118",
+    "result": "ac5543e7acc8ae22dfae20c79534dcf13c65ee5dc0d60afe2402a4294fa9f6cc",
+    "edits": [
+      [
+        58,
+        1,
+        [
+          "          · exact_mod_cast primorial_le_four_pow (2 * y)\n"
+        ]
+      ],
+      [
+        218,
+        1,
+        [
+          "        · exact_mod_cast primorial_le_four_pow y\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqFinal.lean": {
+    "source": "f1ea617e27335cfb5ee34391f1684879c32da9d608880ed96f3facf245cd4515",
+    "result": "79b0ed2f87a8e63fc14b956b5aa9183d3e8a75cce9a79016432bb73df60b4773"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqJac.lean": {
+    "source": "1f2eac97c9e7a275febf7b9505eb54708798b8386d1b350fc5fffea94d2297d2",
+    "result": "97fd29de94eeecda6d25e89d0f253576aedde2df3375ab8dee094660db797968"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqMain.lean": {
+    "source": "b6f9b5d4dc70d0a325282becf26e7b24bf62e9b96834496ac9b6139ee2bfd326",
+    "result": "1cf93bd88b613c39b6dbf4d6b524b0e0316a6be3e257fffc8be1bd2f051fa6bd",
+    "edits": [
+      [
+        11,
+        0,
+        [
+          "set_option maxRecDepth 100000\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqMainA.lean": {
+    "source": "8eaceca8a5cc4335b2587c939f533f71ca8189ab6c931dd9781768a406e8430e",
+    "result": "76717849f3e3d8dd3b54832466fc493a282bb9983ef9e35bccc467997dfbd8d7"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqMainB.lean": {
+    "source": "89c0752f0d9e8e19f5eed0781aafdebd667f6ae0be58a4b8e23556c37d69df3f",
+    "result": "c5e9c675f1f933498c8e9abc1b57017e393b7e50d37d0b985bd8adbcd2a4ff64"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqOrth.lean": {
+    "source": "12175719a5a386feeaeeaf005fb30d6b4742032f12d5d0c8afef378b237a9c56",
+    "result": "38fc6c3de6aced774077dc33e8a2b7841122c2463db853764c5b6620b4b12dc3"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqPage.lean": {
+    "source": "b27b703f7bb9526ac86dc9eaec58508f137c70eaeb3838343b1762a60243abef",
+    "result": "8f53a2e5966f014f44267dcbbb9fb976c57de56a837efe069d6afcac098166b3"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqPairs.lean": {
+    "source": "9738e59e711db5602f8d7bffb906bb92b10b0af7164d89cd940baf3858e23e9d",
+    "result": "88bd323f2539e77d30057784e0f4d1cd11502bc4e6c6be5972f7b4c4fa03bd50"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqTwist.lean": {
+    "source": "ed1111b8c79c6a2c621efe16cb1bfbef7c878cacdc729a50752c73ca6e71aaea",
+    "result": "9f496071dd4a7d38684c8b028fe33f7baff6df81ef7424cb21b983d0744bb706",
+    "edits": [
+      [
+        121,
+        1,
+        [
+          "          linarith\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqTwistA.lean": {
+    "source": "91190831323d3982b2fce36ccb98681e45c442a29ed1eec32162dccfa102600f",
+    "result": "0a38d9a1d21cde77d77ed5e6e2e0fe338e3db6b6766f72f9e95deca6f77cdf48"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqTwistB.lean": {
+    "source": "a5dc56d00f80f2635daf0fffe30bfb8284336931667338e608a820ba37113b09",
+    "result": "078369f2afba231629b6746be415d9883af54e50803aed6cb0d04933dd834cbf",
+    "edits": [
+      [
+        35,
+        1,
+        [
+          "      exact Nat.Coprime.mul_left hb.2.2 hus\n"
+        ]
+      ],
+      [
+        79,
+        1,
+        [
+          "    Nat.Coprime.mul_left (Nat.Coprime.coprime_dvd_right (Nat.minFac_dvd s) hcop) hpt.symm\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MSqTwistC.lean": {
+    "source": "ee60c5924e607fbd830370ccf525b61de790a8dd6c3d395d488c4bf3e858b611",
+    "result": "61ffcfb7621da87932a24c53e54b88144ac6782f80b9256367b01204e6fbbc66"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/MeanSquareHypWIff.lean": {
+    "source": "7d765a6d89096ccdcb496ff4d15f4e33c31c9c6dadf718043ded31be8a3bc579",
+    "result": "483dfb7f7d8ba7cb5def9fb0bd134e6894f2b730ab4b5b5099267aed43c5c5f9"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/NormUSum.lean": {
+    "source": "6fe735bc7fc1662d859af70e52e1d600ddf927ad557dd98ea33972558306fb4f",
+    "result": "1a0109161618d58e3cd4293b78997d2c6c7d50d9320892b1cfcb63853ef3123e"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/OneLeLogOfThreeLe.lean": {
+    "source": "6f78d2b862375a2db34c75894b90dbf1b4266eefe740466225adaa7b34a655d4",
+    "result": "7ee38e74a007edfd88981b42ec74a5d14c0477c5f8c34bfba936d08dbacfd2aa"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/OneSubTwoCpowLower.lean": {
+    "source": "bd41c64ccf52a81ddab0b2c7355111681d948cbd50d6dd42fe559c0b3c2841e7",
+    "result": "ccbebc8bdb94c49f152e338767399e9deea8a7ff1bde7af6c7da6af50e7b8295"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTBAsm.lean": {
+    "source": "3350c3876d260c73a8f1ddb4da6f8d1f0d0968b340f95f8a00cf42d98ac13b94",
+    "result": "2f26aae6f7bcb2e04fcae8a7adfbdbb227ecf98d0d9b298302d1315c3b4a28ba"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTBAsmA.lean": {
+    "source": "c1c4ad0e9ba529141b228e9f0c3da7fbd54e1222f6435a3a1b17d30667d7280f",
+    "result": "01f2f990a4e94c204c919b1c9dca075a0ff0f88ccd5522fcd3aef6fdf5e3784c"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTBAsmB.lean": {
+    "source": "282fd9d343caafd41d763d96a0b84c5e26e49dec73a81eb464eab652df903269",
+    "result": "4941499af5bd14eb2f2f5535672b85de5766ac683bb3fa37a2cb73cf08252070"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHB.lean": {
+    "source": "23ede717bd8c6b4f39fc0d0f36b9b06a825e108c117d6f515b319ae9a3c0424e",
+    "result": "c613ef5de5d80efde554f96f1aa9dd7b4ec2f1c4ac9863ad9d1a399e600ad7c2"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHBSt.lean": {
+    "source": "7a0332eb08c50597d175b49ac021a6040e66f3f8355ae5c2ba593b124e11c334",
+    "result": "638334ef087f7bbffddbda8d26400c838d189e877246e699393a8566fe2c5438"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHCauchy.lean": {
+    "source": "638eb33aaf8d8ddc3d3f6017ad37e63608b1afe28c33f2a1c4816ec72565abd5",
+    "result": "45d961ad694053c0aff182bc0d13d5bc10da9bfe41ddae955223277074172ecb"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHDom.lean": {
+    "source": "fbcb2cb2b9b17bafdfed00e9c674092bcc3d2797f8e4525ae6822e096e53d354",
+    "result": "4a3653d2a37d295097e6f6359072f10391c5b68470e8acbbf6de306cc9d844fe"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHFinish.lean": {
+    "source": "be37d23e8f2341d4208d07715592d5347e3eea080174a3917d5954ffc6f17dc7",
+    "result": "aa6fb14390265ea599e6ef43897ac60ff5c8df7cd17de82879eaff1d2e5d772c"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHFinishA.lean": {
+    "source": "78a2e6aea00500b89e6aadb77782a253f207d8b98594d6d35f322f0ae73ed1da",
+    "result": "8bf719859ea5873a5b41e7eaaec9a4d97098d6ee0b0ec854e88202a062f04161"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHFinishB.lean": {
+    "source": "df14266e51a45042df2c6d46fb632aab880e0fe84eab34e3e11aa2f93c5b58d1",
+    "result": "56f53d225cfc27d5614625b47de92bac9444abe4fd04d804b13b83264dd0a712"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHHyper.lean": {
+    "source": "d3bc9de8b1fe8d297b51a28e44f07b00cab7ff586597f70ade6c37e905efbbfd",
+    "result": "a55d81a11ba25c50f610b257a7137d20953b15453926998da8e70ec6f5bad57d"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHHyperA.lean": {
+    "source": "589fa9bea0d8ba6c6751577b1d9cea2cc65ab59fb5b1b1e5f2c3db142d3483ae",
+    "result": "8ccd58900191429eba6bc1106a707642468c4273835a36ae9660c1c70067923d"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHHyperB.lean": {
+    "source": "97ab29d23dfd0d2f34eb99691f2c0a0a563afc70cac5b426f4bf4a5ae9c2223d",
+    "result": "7106a8f1372793164077081da46b80ddb3a7679edfdf553ff8b3733a7e4fb450"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHHyperC.lean": {
+    "source": "c2923ef92f7dba792878a615e5b7829988cf4ac5d0fe0db33efabf91047b216a",
+    "result": "dd996d9f3b39d0f35115bb24883f0b1712d3f9977afd3619b1ce02cae02f03ff"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHIneqA.lean": {
+    "source": "e5eb6e2eb3f4cbc839f07258f7e69cb70895c0cd2ed9bcae43054e4934ddc4f9",
+    "result": "cf4ef379083a1094c94da48d952dadd8157f0da548843c8800c136223ef14b0b"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHIneqB.lean": {
+    "source": "83a604b48f4148effa2f4ef52ae9f395748ab222aaee4121ce1d4e8de3c11860",
+    "result": "d4889702775659be63b9f1e9f4bfe2aed01a6f6123cb67b945db8301f1e65716"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHIneqF.lean": {
+    "source": "d9ecc932c8213dc4a5ba090d384d895065e5ca6828265fa2ccf829359ba6458c",
+    "result": "6f1460ccbf31d317824d60ce922f85da8a2ea0caf0a53297a6c85d47359b18ac"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHIneqFA.lean": {
+    "source": "17dea291e0ba49fc241759090e2da90f388fd6d1aef1a512f5184609af668f63",
+    "result": "7a1d0405951b83136fb5df0955c6eca379850de65d99ecfe70241a960cecbde5"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHLocal.lean": {
+    "source": "9026a8792398f63f92e40a5d5ce9219e0eac153f0faac1d8543b203917d4040a",
+    "result": "07731e5015cf42bc0ded7a0e1e36c2b66f136b68b6b0f4c50d45a7c66738049e"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHLocalA.lean": {
+    "source": "6a3b4b57b13ecb692ac1bd3888fe0e273b681725d251e1c2d0d8c4bf0a26bd8f",
+    "result": "29089367ea4e49308a75d0193d16220ec0889be59ebebd9082477b51611ae805",
+    "edits": [
+      [
+        27,
+        1,
+        [
+          "        Finset.prod_le_prod₀ (fun _ _ => norm_nonneg _) h1\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHLocalB.lean": {
+    "source": "7b8c975753829f1aa0eda56202d8f5cdcd7168ae80085ba97cafde9e3f90b3eb",
+    "result": "03a97420a195c3686aeca873d15900e343b972df770623ad0fe365eb29f1ac9d"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHPos.lean": {
+    "source": "5a8012733a02e27e18060a338b65645125cebe841127d404a4d3f1de34c9c7db",
+    "result": "3af346870ab5a11bea959b76cd97429d8425db9a3ac371c2f5ea8791c436079b"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHPrime.lean": {
+    "source": "e829cac4f3dcdfbc82f1a6d9fc765bfcfd6ef0d09b44e61890213d2cf486e4cd",
+    "result": "41374aab34e4b741ac28c30f880fbc2bfaa590df6ab7e005eec1b33de29e9f54"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHPrimeA.lean": {
+    "source": "bae5d60b985bcd7d713b53ffc86fbfdb0ddc1ad58e75f0b76734a67bc2a97ea3",
+    "result": "679737f6ee7be933323da4e9756654a6880f696fbe9a628928fb9942c1845a46"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHPrimeB.lean": {
+    "source": "79228996c2d2099465a0ba69d345fe9f315868ef7ee5d7276b502c144c2fc954",
+    "result": "ed7133a12aa6d557955796139d7d3d7e05e6ef04aabebd267f52c5c74464f67f"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHPrimeC.lean": {
+    "source": "4cf919ec0f9dceb1f85c6efea669b3ba277483c5e1983398be6a23b0b62d4af5",
+    "result": "cf9377c19cc6b2b3f822f4d87abc4fcf0c00f3102c34d3e8a02a45279344f1d6"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHPrimeD.lean": {
+    "source": "b5b7d536b8681a8f0f030f5783c627224538b14a78f52e99da320500a4437955",
+    "result": "71835a6441100faa01718abe1c02eab2b77ab3fdba9bb9bce4b0419ef1d035a9"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDHSt.lean": {
+    "source": "eb0a2df979a67fae79dddf81708aafdfac1bd58827dcd97c0a0b6c34c52f0057",
+    "result": "aefe568b5cd7733feaf3daf4a3168b5d6c93ed464cb7e53e8041cc1819dd9a63"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDens.lean": {
+    "source": "4e27bb2c15942e3945782462eb165c3e0d0a2e14bab99775aad50f79d22ca755",
+    "result": "2e47ac8ee7c74a1d390bbb4174e53d69d785ff44cd5560efb3a4b722b5a24cf8"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDensBlock.lean": {
+    "source": "29cdc05744bf8c4f4fa0bce51f44a2783301a0ede50990d3f9f9b4337f28194b",
+    "result": "729ded31a39fef7bf1b750cba4c1b633876a7a8f830033475af5ae80432c8118"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDensDiv.lean": {
+    "source": "3d5061520ea3efcb59d5d563fdf6cf405968a94cfdee96a0c876d61d3a13d9f3",
+    "result": "94453c9e4514219cb024c2d51760c15b0b6a18896ccedf46e43b8834d87d35dd"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDensLs.lean": {
+    "source": "df1f38f23d6aece46f8c8607d55852773c73880964dc0a9ba79a55a3c7f347a4",
+    "result": "e71a8839144d60aa4c5e35307dfa31baf83b2c6f32435149e043e316843006c2"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDensLsA.lean": {
+    "source": "8fa6222d11f3959b54b8b0c2ba24dabb24484e2c6ece74da0335f094f4acc4ff",
+    "result": "779ffc0746263c4ab95daee347fd2d8995bb49f5ba69985e51a0294c9e0586c0"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDensPair.lean": {
+    "source": "c62d25394940073fc421c4db948da4d8acef1c3cc4e695b07fc053739b05f6a6",
+    "result": "9729530dfcd30c0accee8459aac6bf191285b328d86b0a856178ef8418355521"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDensSpace.lean": {
+    "source": "a893b689fe19aa6e85cbf42312029a4b2cf0a653defe5f85a58a054a5a40e8d2",
+    "result": "1d6b2d205c78da89cde1f9929ccf63de8a964d93b5be16ea9cf95b636a1565b2"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTDensSt.lean": {
+    "source": "0598676b43460a9f530f6682821acadd38d50aceb9211c994f188e68d0892ab9",
+    "result": "e704c9eaa278352fc1441f11b7f4e33fb1bc988ef9aae6c66a33a94cd8af77ff"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTEOf.lean": {
+    "source": "c419200598e47da839653d9650561fb9e0a876b3d7307a338bd9812e05d085cd",
+    "result": "8b32bb64ebd4abcc9d1e5979ac3fcb4b00b64ca40191b8f24c23587b642ae771"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplBox.lean": {
+    "source": "26fa5cadd37c852e00495bd8bd7d4f658ff96a0b819933eea9d4bba38ca3bc78",
+    "result": "4a339895b42097bcd0c4a8d3a9bd7478fda3eaf33a7336a93b709f136641d0f2"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplDefs.lean": {
+    "source": "33b835db0e53e804bfedc2020e9f22819e096fca61471ed23c3bdfe1abba8652",
+    "result": "db2cd115204a93ae9de4266f0bce1b897b138e9fb2cd042b738b352f669d7c31"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplEdge.lean": {
+    "source": "1c8c181e13f45868809771c09e1b07f6b675a379c0cb05534f7d21eabb57c25f",
+    "result": "ce529475ac3358196cbfbffbda7bdb399cdd399dcbec447c2c8a0a48b5af6bc3"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplLF.lean": {
+    "source": "14324a5864f7cfb9e9809e4617859b8f86ee38fcb377754cfa078323b83d4fa2",
+    "result": "f14daac646ef529568a648d210193060dc5e3211964a7f79215879937f520c26",
+    "edits": [
+      [
+        111,
+        1,
+        [
+          "    refine Finset.prod_le_prod₀ (fun _ _ => norm_nonneg _) (fun p hp => ?_)\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplLoc.lean": {
+    "source": "bafb63819375e9b2c4fbe9a14544c4016e8173961c3b24b4e106a9fe9b4f4e76",
+    "result": "0ce7ef262291fb1a657a22625e286b8f239a1eab7e72ac6fc00e8198b8c6f5aa",
+    "edits": [
+      [
+        178,
+        1,
+        [
+          "    apply Finset.prod_le_prod₀\n"
+        ]
+      ],
+      [
+        191,
+        1,
+        [
+          "    apply Finset.prod_le_prod₀\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplLocL.lean": {
+    "source": "39d035e9ea20c2fa93163f374c8024f941db3f75f2d8e975581c12472d5c13c6",
+    "result": "6e4a5d282fcadfb5c052971369e49370ad45389f7685527718111b346bbe9de3"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplMain.lean": {
+    "source": "266a5e952735941c611024eb33987e6eb231ccaaf69711846547bf6b4c22a5d6",
+    "result": "77e32e12fe2797272414822fdb8d1236f347e9486feb3296c50807e21fcd67cd"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplMainA.lean": {
+    "source": "8e5a161b62b53fdfb9e83875e6d4c7889c91f39b5a950480a6cdf43a9008c3a5",
+    "result": "15dcac2a59533cea479f1438c178c75b262b87f24307cf4a07792e1b011ea37c"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplMainB.lean": {
+    "source": "4d9dd1f3771ca94b5ae4dde2ceb3ce09c3c36bfa58bb11d9a92ce62f15ac904a",
+    "result": "3893dc267e7789b6c6c5fbfcf0d37eccb7bd85e9c10075ef1b59ef281a675a3b"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplNeg.lean": {
+    "source": "ea5bc15e478f6049fe095294fb61e76496783cf80004a51ce9b78e87c316bdbb",
+    "result": "e22da034f7c2c3303841bb1d16f457b4e1266b41cd8e6a21ec28a0434fd323d7"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplPick.lean": {
+    "source": "0a8b5b82cd285f287376bdf273d6e7bf7f5c72defdca1cc49d642b92a93fd1ba",
+    "result": "c2e010e36b9a0a0648c31888988afc72d91c4f2a408d50969845a374b0d58262"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplRect.lean": {
+    "source": "e3e4044c4b9a8551edf0e93d050934ccbf56ba3b08a1e5a06e5f82ace7716270",
+    "result": "f365ba6ee0d8a30534cb569c3a005f2b1a3d4ffee594ec85c9b5e6ab6438b539"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplRectA.lean": {
+    "source": "b44de6a73314428264d00f7daf0fce865d54c7b5406e6749a8736ce03bb4b5c3",
+    "result": "1f788c42f2a3c303f9b6e9603f0e23c1a0be4b8eb69d6a4c24979139a4c1cec2",
+    "edits": [
+      [
+        17,
+        1,
+        [
+          "    (DifferentiableOn.fun_finsetProd fun ρ' _ => (differentiableOn_id.sub_const ρ').pow _).mul hh\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTExplRectF.lean": {
+    "source": "0f4508c0e9cc4c183cd55188ad9c34015190fc324e60f352438738447344478d",
+    "result": "637f32ea3de544b96181668940a5af144bed33c41d75cb3b019399b6833b330a"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTFinal.lean": {
+    "source": "9640f2f48b38cca23bbe8abd79095d1c684e680cad8b3683d96904387100554e",
+    "result": "45a6e7ef8c851072d517cb70f661e0e0e47d22cfa7b5af9767637e1ba13810d5"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTGlue.lean": {
+    "source": "44e5bceb8cd8b9a3259ac83666b47b42bf786588577b733053c68fc3fd0a08d9",
+    "result": "7aaf17f2dd9d838899f5ec16efb8ff2f42703e0701f9bdd4432582bf8136640e"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTPiA.lean": {
+    "source": "dd45ebba8107cec0820cb80a92755e3fb4b9040a21db34e35f2ea20b7dd6632b",
+    "result": "8cb6de767147f8fdee31233c1a83a34a794ddeac38f1064e4172800cb55d39c1"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTPiB.lean": {
+    "source": "a685367756a83c66464fee949457d87a2b9fbd4812e1f56e08f52a9ef4f1f22b",
+    "result": "546491fb3937accee4dc14221427a51c3f93c41c240b4921c80ed5dee2274276",
+    "edits": [
+      [
+        55,
+        4,
+        [
+          "    have hl : ContinuousOn (fun t : ℝ => Real.log t ^ 2) (Set.uIcc a b) :=\n",
+          "      ContinuousOn.fun_pow (Real.continuousOn_log.mono (fun t ht => by simp; linarith [hpos t ht])) 2\n",
+          "    refine ContinuousOn.div₀ continuousOn_const (ContinuousOn.fun_mul continuousOn_id hl) ?_\n"
+        ]
+      ],
+      [
+        115,
+        1,
+        [
+          "  apply ContinuousOn.div₀\n"
+        ]
+      ],
+      [
+        122,
+        3,
+        [
+          "  · have hl : ContinuousOn (fun t : ℝ => Real.log t ^ 2) (Set.Icc a b) :=\n",
+          "      ContinuousOn.fun_pow (Real.continuousOn_log.mono (fun t ht => by simp; linarith [hpos t ht])) 2\n",
+          "    exact ContinuousOn.fun_mul continuousOn_id hl\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTPiC.lean": {
+    "source": "6f8653f304761beaaf91070abad13d76b9b1d18bbe6df46b5b3d5e056cf24fe7",
+    "result": "f986cb17464ebaecc2bdd4f8627eaee1347f253e003819f542ce8d49ced2c112"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTRangeA.lean": {
+    "source": "cd6f2bf12156dc667cbff18f2403ee792eaf172904a05f7f6b24878b6b47a3f2",
+    "result": "ceab9749540d1efaa71c1d270cd9b37baef97a45e468506175856eded73f156b"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTSharp.lean": {
+    "source": "b5a2f0355b7f2c0b0578d1d88c2ede63dfd285f243e6cc6cf1b77bd9f303bc9c",
+    "result": "cfcc750d404977f661cb2471623e81b09ac382d2b8d3d9fc29967e8ebb98c1d5"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTSharpA.lean": {
+    "source": "3e546bd02c1696eb4b88c68665946080fec82ab81283d8ba244ec294ddab855e",
+    "result": "8ca9a81f7cbcdf94142ffc2fcd45784c7e0f3a31a4e1a15e9d8e1a6666573e9c"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTSharpB.lean": {
+    "source": "ee19809e8903da0ad82bfc4e692abe2796b00cf51452c279cedd22090903ffe9",
+    "result": "74e930d924220829a58fc34290f459ff7f5c0db00c82986543b6262b717e3390"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTZSum.lean": {
+    "source": "7c323d800036eb5bffd8616e83cd718b3aa8d0766f13d94d90104411b1be9677",
+    "result": "31513d8ed3f3c0ffaefbdb16f0fb530369c2f6967b1fd8032e8fcad216f48c7e"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTZSumB.lean": {
+    "source": "d0948ab8469d20b3389262b3fb2a94c4f7ae9d23053e2fe71f94e89df0f3fa5b",
+    "result": "a9a5124a3139ecfaa2aa9a6dcb0c11eaceba2d5cc45d01c79a7bee8312813c07"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PNTZSumL.lean": {
+    "source": "e2b6ee5ad8e7ec6669b1826667fdb54b40cb171253700c4925538fb8097a0ebf",
+    "result": "b20119649aaa519a3f6635fb3aedf4e6fbec40eb080068f7a7d368dec4afd778"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/PrimeCountOfPsi.lean": {
+    "source": "6d2c7c3bf07e99f25fddbee07814d0c21e5eb04fa968dc8f2417e29f5b2cbced",
+    "result": "e2976d593f736caebf806a4b67981190d133ce0a5aaff359da56d310aea70e04"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/RootNorm.lean": {
+    "source": "3dfc722410a27be4dc22b39115dba8bcfe1f78026b60b483e07fefa53e9d993f",
+    "result": "88d921eff53d0decdeff0abef1ef27a88349a03d5986435f66361e2cec032472",
+    "edits": [
+      [
+        136,
+        1,
+        [
+          "    tendsto_finsetSum _ (fun i _ => ratioLim (y i) (hy i))\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/SecondBlockCount.lean": {
+    "source": "45d89f99fd96b6dc0cc41ecb0a18af8383f170153fd4c8b129479667a4510df3",
+    "result": "1370272daa87bbfce5b463c639a6181d93d0432561b44c611b21c68c56eaeae9",
+    "edits": [
+      [
+        124,
+        1,
+        []
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailBox.lean": {
+    "source": "fb2e997f972ec6193f47b767cbadbd2f634894facdba6691b4fd8240dd218081",
+    "result": "fa5669f05618bfb6b3a490a782cf1e7f8e074bd09b2082ee3cd12973063e6a85"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailContour.lean": {
+    "source": "d25a759e5ada7e18a9c61e575a030e29739014163c3cbd3fee0c5f7e2a3e335f",
+    "result": "beb12b254bdf6b2f43b9c2ee7f6fde0cac80df966f012c42c11b59e6f2653967"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailContourA.lean": {
+    "source": "9ba64d2922807418191610c05cce807236e80914826c2f468f181ba300215947",
+    "result": "281993314388393971fbac0d3964bd36884603ff4256ca84082847d5f7444e14"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailContourB.lean": {
+    "source": "207b697bc004f70dbe2969f3966fdb01f4ca02aa3bffcbc802b172612965ac83",
+    "result": "d5005793389bbc590cded8ef1f0f86c97d85f23d7769ac0a70dd06f6637e8d1f",
+    "edits": [
+      [
+        199,
+        1,
+        [
+          "    Continuous.div₀ continuous_const (continuous_const.add continuous_abs)\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailDiff.lean": {
+    "source": "a49eee451e151582a4665b89c592ef01490c02751dee826bf2b022b80cb96cdd",
+    "result": "96625b98caf5299fda1557f64c1055a01ced7991709e911b6c8718072621392c"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailFinal.lean": {
+    "source": "fe71ae96c6fa86fb2fe6817f863ff614031320ec1c1f3ed21ac0c268c95e14df",
+    "result": "f1ffda97740716f1cab1116c49c09656db147830de3ca1a208e21abd08974b26",
+    "edits": [
+      [
+        7,
+        0,
+        [
+          "set_option maxRecDepth 100000\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailKernel.lean": {
+    "source": "634d8f576e6e4175e0dd63118430fda145fac310eae7dc4e13278e00b1c3e26d",
+    "result": "9def5ac100d1a901e3d603fd1c31c11595221237a7899e7466eba4489ab04bd9",
+    "edits": [
+      [
+        93,
+        1,
+        [
+          "    Continuous.div continuous_const (continuous_const.add continuous_abs)\n",
+          "      (fun x => (add_pos_of_pos_of_nonneg (by norm_num : (0 : ℝ) < 1 / 800) (abs_nonneg x)).ne')\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailMertens.lean": {
+    "source": "8b1784897a83b7f3da7e12162f0bd613f3b4f98caec1d2bb3a1aac202db63d13",
+    "result": "49599895c8b1ef79685e4607fb196d05703c9649f44c873fda3a8637ef78bd07"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TailNum.lean": {
+    "source": "68d6752fd2ba44ce448bfc4334a3c2e029650474f677715c559e06b2f7430a01",
+    "result": "bd4b781dad853d78536d172c78c12ed0b4fe4a4089312b0f348a3131b5222ece",
+    "edits": [
+      [
+        3,
+        0,
+        [
+          "set_option maxRecDepth 100000\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TpCoeffNorm.lean": {
+    "source": "d6488651ecfb1886e33405e29b28e08bd83a460bfc870fd8d71d7ab1ecf5ec67",
+    "result": "8818029a34d67721bbc5476fe0bd58a779e67c4baa1a2dee7d9f2635b6fe7a55"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/Turan2Main.lean": {
+    "source": "71b798c12622ee94f89bc88f4f101732df8ea6fd3cd46eeeabb3945270c045df",
+    "result": "3782a953d07119926c07ef53f434721c6382b3b252af83c6960d7005b9a193d7",
+    "edits": [
+      [
+        26,
+        1,
+        [
+          "        Finset.prod_le_prod₀ (fun i _ => mul_nonneg (inv_nonneg.mpr hρ.le) (abs_nonneg _))\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TuranPowerSumBound.lean": {
+    "source": "16ff5f51ac526f272564d7f0048c9bba849bc674d1b7cb6b403ebcb4f465fee5",
+    "result": "fb37359f903f8892df00b98a5de80105a3f067388e5d99681d3f7e7a932958a9"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/TwentyFiveMulSmallConstant.lean": {
+    "source": "499ebb55c5d61eca397db3ed34bea8aed09789e49302e7399b97a8d74a39bcec",
+    "result": "023e5f54151a70cc7eb13a6f6dff5ddcf2182cd0de9f9c9ae7222b5e225a80d7"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/UbTerms.lean": {
+    "source": "9a3641dee9074ca368dc8a6a26e1f854077214acb085439584ecce3335086f76",
+    "result": "6dab6259e0cff05039b6879d4e8ad733db1f9cf5154f065c8680643f33a73785"
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/ZeroCountFirst.lean": {
+    "source": "3860fecca57c4af7b326485306bc6ae0233555aeb23cdc6858455c40c4b132de",
+    "result": "be8e7314fe42663bdb44a657b8974613f5b867b2e0753e1b7924b42cea8d8841",
+    "edits": [
+      [
+        140,
+        1,
+        []
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/ZeroDetectionSecond.lean": {
+    "source": "56475606e95773e2a89105ef924cb5a64ec4057fd29a637728604a228721e81c",
+    "result": "2e7e6f1c51adb05657b84d053885969ada9f36b61b2f64286ed64f4528ed837f"
+  },
+  "Formalism/GL3MeanSquares/HookFormulaTorsion/TwistIsPrimitiveCharacter.lean": {
+    "source": "26398f2a6149d230fc6b81e77be081233f51d40b1d85afbe52576ed2fcea8cb3",
+    "result": "7ddbe5ebcf5f172d9fd14ee609debee6da4cee303c75a9602a9fe56b31ac70e4",
+    "edits": [
+      [
+        246,
+        1,
+        [
+          "      (Filter.Eventually.of_forall (Set.Ioi_subset_Ioi (by linarith : (0 : ℝ) ≤ V)))\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/GL3MeanSquares/HookFormulaTorsion/WeightedVonMangoldtSumIdentity.lean": {
+    "source": "6d9dba9ecff7a6def1f596fcdbfbbc0cc48486fb03cfb8a3797e7c29535de968",
+    "result": "a5b991a831798080e80a778b540f199cccfcf6462112446fc7cf65ade96ffa14"
+  },
+  "Formalism/GL3MeanSquares/PrimePairOfBoxAndWeakMeanSquareHypotheses.lean": {
+    "source": "71efd8ce3efa7d7ff1837af33434fb3b3c5375d40f1acffc25b40007721ec94b",
+    "result": "0c6859516f8732e2317619623a010b8aa1e5b787db6e72808f1f1697eaae96e5"
+  },
+  "Formalism/GL3MeanSquares/SecondEstimateOfIntervalHypothesis.lean": {
+    "source": "0e9ca3d5606ed5d1cb51146ad43124b5df25a4d1e376fef2a4153f92e2fc4a44",
+    "result": "4ec5c54a56030ac8b0c78944ec3ae7c0c5ff99455fbbddeb06a8f070b334b595"
+  },
   "Formalism/HalfLinks/Statement.lean": {
     "source": "483b5e42711e9eb57c5f45d6526d1780a20c4783c959603f8c516367cf5eade7",
     "result": "646e1b4a025e47b3095639567fa90398ad149f4426468d17b99a3769d7d2d0a2"
@@ -11,6 +739,37 @@
     "source": "fb31cc69c4023f09df8fe772478ca51dcf1c2c116ed98dd97ff31dbc15090afc",
     "result": "849f4ad9ae47741b62edcfe78d32dbe34ebc189eb6d3c28486880b13d780e78d"
   },
+  "Formalism/LFunctionBounds/ExpSumLowerBound.lean": {
+    "source": "89128ef046bbf8a2fab809aadc41b4c603a9cdefea21d5edac537fa75db28ee4",
+    "result": "123928e0bd9c246612a6ab439aca549d5baa440a10ccc7af986dd7ceb7d52987"
+  },
+  "Formalism/LFunctionBounds/LFunctionBoundsProofs/DivisorBound.lean": {
+    "source": "eb9c0a6549d5c28eac8def7e207e5ed593769fe833d09a96cdc1b80a2203f40a",
+    "result": "4d65ff1d0d977d8d2fbb3eb197140d4e5b3ac9c65dd3660a8166e632566e6fe5",
+    "edits": [
+      [
+        48,
+        1,
+        [
+          "  conv_lhs => rw [← Nat.prod_factorization_pow_eq_self hn0]\n"
+        ]
+      ],
+      [
+        51,
+        1,
+        [
+          "  rw [← Real.finsetProd_rpow _ _ (fun p _ => by positivity)]\n"
+        ]
+      ],
+      [
+        84,
+        1,
+        [
+          "        Finset.prod_le_prod₀ (fun p _ => by positivity) hfac\n"
+        ]
+      ]
+    ]
+  },
   "Formalism/LFunctionBounds/LFunctionBoundsProofs/LFunctionEqGOfOneLt.lean": {
     "source": "a0de79a9a1b6321a3241295dbd5125083ea6ab0172c8789f798c3413ec2007cb",
     "result": "884b45347f121d06b2e32eca05b9ff49e608af7a9395babd12b554a571fd8fc0"
@@ -19,6 +778,26 @@
     "source": "b4048c955b1c27abda40dada8a5b9f8e1eeb160f58184a3f5895f4d8714d95a5",
     "result": "5ed3cde43f92720f0d875f586cb71727e5b174bfff136803d5dc014cbb3d8952"
   },
+  "Formalism/LFunctionBounds/LFunctionBoundsProofs/RectResidue.lean": {
+    "source": "6c59f83bbbc599c71803603e4bcf3b909e756f180a2c2e978bc8f97f23c6fb8e",
+    "result": "55fed770cc7f9f83d98f404007acc25976fbf880cbff24750c31d13347e1bd34",
+    "edits": [
+      [
+        110,
+        1,
+        [
+          "        exact (continuousOn_finsetSum P (fun p hp => continuousOn_const.mul (hcont p hp))).intervalIntegrable\n"
+        ]
+      ],
+      [
+        112,
+        1,
+        [
+          "        rw [intervalIntegral.integral_finsetSum]\n"
+        ]
+      ]
+    ]
+  },
   "Formalism/LFunctionBounds/PositivityBound.lean": {
     "source": "3dbe3585652c017f2d02800ad8d40bd3564847b6845f659a0eb7dd78266a0085",
     "result": "0afa57840a8b7e852da2d1d461f2e6c2072cca100e322bc454c417af82f20556"
@@ -26,6 +805,82 @@
   "Formalism/LFunctionBounds/Statement.lean": {
     "source": "dfa61cf615914092fcbac4e69a1d67a9ca47464c464e1f652fab65c277198f3f",
     "result": "2346ee0c6d4f4f88d8feedbe92fcba184e794a5138897157eb17bf0b98aa6a5b"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/AbsZeroTermSecondDifferenceLe.lean": {
+    "source": "fa3f9fa8b0448819e940271f8d933687cba8ca29fde350a2be045ba4eee1cf73",
+    "result": "ffd409d2638640d298a43148d9d58f2d07f4f30f4c6699eecf9f26a725e9f314"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/BqCoeff.lean": {
+    "source": "27b3ab623d16b68b545eaf9cb36dfbd3e59c1d47d46745fe48fc509e0e42053c",
+    "result": "02fbdd44fb1851311db0421ce3258d5415459c32dbe382cfb992a5c2981119de"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/BqEntire.lean": {
+    "source": "8831a716d349cd98ba8475752b7c38b38474ed1c5ceb83790ee95a0ba3f0929a",
+    "result": "df3726b9872ad38945e3822547d1c6ff88bade28874a4c1c300be30198cf1196"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/BqGrowth.lean": {
+    "source": "473803f2f76e6340a2a987b43966b2294e9ec868cdca24f5ab9c5dd050e6764f",
+    "result": "3a270aab866aa47dfdad1704732c6ae58fbacf8a0bc3eeae2bd55c5b88e556b7"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/BqKeyOf.lean": {
+    "source": "8b9858f3c817bdfb0e6f926bef883bbf3dc05233fba47ad7b05cf017a3c3c75e",
+    "result": "c49ece492f946d1d6cba33dfaaec035c860edcc11d9e0c3b782a2ef5a7b42864"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/CharExists.lean": {
+    "source": "2e1adb1750bd1beca9821bf77605f5d471d9c364ee6c4c379160e043822bcb2e",
+    "result": "ad6e0757ea17a22091de2ed0d90f00a39f51027f56912b5ad69c894fed4deccf"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ChebyshevCharacterExplicitGeneral.lean": {
+    "source": "2521f54086d83d7ca71078fd34da8e2253f39704a85ebc1712a7d599e0d190a2",
+    "result": "7dd25e0e7ca93bf001a68317cd87aed6997e06eaff4dcd12218d03c7d477d1a7"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ConvolutionNonnegOfDivisors.lean": {
+    "source": "bce69ba172ac48cf5e01da5db546c524af1efa0ffe603c56f604067b5434bb24",
+    "result": "07caccceed0623a41689c861d1e9a752ebe741ae99df1afa8acf6ec5f0a0050f",
+    "edits": [
+      [
+        13,
+        1,
+        [
+          "  rw [ArithmeticFunction.mul_apply]\n"
+        ]
+      ],
+      [
+        25,
+        1,
+        [
+          "  rw [ArithmeticFunction.mul_apply, Nat.sum_divisorsAntidiagonal' (fun a b => toArithmeticFunction (fun m : ℕ => χ' (m : ZMod N')) a *\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/EulerFactorLogDerivBound.lean": {
+    "source": "4f58a2f138551bcffe589e1a7fc269096bd2ae8f90241b1e7c2c2f0a883611b1",
+    "result": "48de86c0092df61e47a73137b9398ed5847f7e7464b010fd3ce315b1637495f9",
+    "edits": [
+      [
+        74,
+        1,
+        [
+          "    logDeriv_fun_mul (f := fun z : ℂ => ∏ p ∈ q.primeFactors, (1 - (p : ℂ) ^ (-z)))\n"
+        ]
+      ],
+      [
+        78,
+        1,
+        [
+          "    logDeriv_fun_prod (f := fun (p : ℕ) (z : ℂ) => 1 - (p : ℂ) ^ (-z))\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ExcBoundOf.lean": {
+    "source": "348f6d5c65c88ecc7ea12d61dcb5588293f08da92a38dfc78cf9dc1832138d4a",
+    "result": "88c86bc1c26d0454084638b32bca3e62cb80b2342bd6d9796f66eee93cfb8974"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ExistsContourAvoidingRealZero.lean": {
+    "source": "8ef0e4ff9683c95e1f60956848d7f23dc8ec49a77fb89f3a4d430f7ee36740e3",
+    "result": "0761c35e7bac8feee11da23f875ff7245055d79f0773eb1b591ff18968ef06aa"
   },
   "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ExistsLocalZeroExpansionOfBound.lean": {
     "source": "87179136a09e6f65d5cbf1b3c9cea5916df27cb16f66294411e6356f391be1e5",
@@ -47,9 +902,33 @@
       ]
     ]
   },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ExpGainFromZeroFreeRegion.lean": {
+    "source": "c1e7a2c4621448b61436529973c8c8ecfa8d2f383702da71d640b7a6e2fdf46e",
+    "result": "94244823d16d8ca0ccf3cf35ce9e7728c1a91503107eddc6dbfb68082524d438"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/IteratedDerivInvSubOneAtTwo.lean": {
+    "source": "fa0e7fb94f25b142f2ee06cd480ce0219cccaae6c6ceedaee0d5242b525f1737",
+    "result": "07f370ad3e86ff37a5b310a708ad1e6ecb55632a300b30e67668cd08c2157566"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/IteratedDerivLseriesAlternatingNonneg.lean": {
+    "source": "cb02d52901536846fe38a53fd45625a2bfae5ae56bb1f80c6ef6df886378c6d9",
+    "result": "ee0529e2c2c20360aee4f4f50f3afad3993e66fd1e3a07b0bf12a88cb72d0e35"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LDerivNearOne.lean": {
+    "source": "5bc0f63764cf15bc00c2c571a55c4c7e0c933fb98a90f1b77771958bfae6c1bc",
+    "result": "d852ab0d3795690d04f340aeaabdab655989245218e5caa9eaaa57304008c6ea"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LFunctionOneUpperBound.lean": {
+    "source": "3a0d6fa0855b342634a36ef027320471f4fac9e128c3830f978887d98b894a22",
+    "result": "5b79bf382b5eec7ae2df752ebc274c226aa5328729c03af2cf557ff2d7b6031f"
+  },
   "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LGrowth.lean": {
     "source": "cd396940bb4deab7e61fb2504a50cb1e95e993b4c045bb929e0506033c22dff7",
     "result": "3ba2dad0d10fdaac7669c781bab3790493f23342575e51b7958ef4a97496c648"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LRealPos.lean": {
+    "source": "15ce91684347bdfd455b9afc177a2d7b66a5a44efc66797da0f4a7731f037aa1",
+    "result": "e32cf1118803b7a89350e1ba686ccf3a616c1b9f5540efb227380f251b5acf4a"
   },
   "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LRight.lean": {
     "source": "45ec16b7324bbd7e8d784faf7e46750bedd52e5646e4367a8d1f320d67aff5cf",
@@ -65,21 +944,186 @@
       ]
     ]
   },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LandauLemmaLfunctionZeros.lean": {
+    "source": "bf3c0d72be5c4f673a7c210f1a39d6874120a8275b996c7eefebd772fe86a4d6",
+    "result": "15d64943a1475001868f4e151a59c51ba73c99d3c39bfeea789323978393e65e"
+  },
   "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LandauLocal3.lean": {
     "source": "7c67995c87b75cd158ad27d00c8b568ddfe4eed6a5f667ec140c1805931e9034",
     "result": "c50f927dee0d49e0edf3f9c6ac12ea4878cc4aaadcb2e0da4ac88593d905646a"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LeOfSecondDifferenceBound.lean": {
+    "source": "aa8abfbf98fd8b84420b0c486ac7e7a7ab9fefa5c3acd2f3293338079f8f8426",
+    "result": "1c43060ace75d078d8cc0595ae7c3d3cb9500a624e883f90ec3fa8b913bf8558"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LocalZeroExpansionWithMultiplicity.lean": {
+    "source": "2e6f9a80e772120f75bcd964167782fed247b260c7db5d63b92926f35eae1eda",
+    "result": "312c0e30b4a153ad43dbc3531306b32c4d13b197f17247964381355a31b918a8"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LocalZerosOf.lean": {
+    "source": "10ffcfa68a3aac721ad89613290066b12607a18a0efedb83a958a1da6ea26975",
+    "result": "8002caac4744e977eb6015362c64ea5fea977b2b60828be67eb9d5b2115ac16f"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LogDerivRegionChiOf.lean": {
+    "source": "e7334fe0fba4d0caaab08c09ed0d433d2293b1ba6dc598b8672becf5474db1c1",
+    "result": "55f9648c34ef1121bc739fbfeab447edc6cfeae32add6a0781c58abd2e1bdced"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LogDerivSubExceptionalZeros.lean": {
+    "source": "f16146565e02719019b95921e3d9ca14abaf948d91a0f37b9867b4313c57c9bb",
+    "result": "0e6fdef853e9042fed04ca4e8dcea00cdb4da3199267abc4c32bfb76c0203a40"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LogTwoLeLogAnalyticConductor.lean": {
+    "source": "25ad8cbeba871935e4e7ecda6dbc3d5e5b969b3242d89eededa2e2cb26c4b11a",
+    "result": "fd8d0ef29cf03fccf766c439095e5863eac42ca5a89712743415badb0bb24847"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/NoZeroComplexOf.lean": {
+    "source": "1f867daf891dce68fd1417aa06d3716262fb34c628a18d4171336b2b433b5263",
+    "result": "fd3206f81b2a69d83fd8273100f94187c65ee919fbea3b616fed921454866bd9"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/PerronChi.lean": {
+    "source": "a926a0fa0b33a67b3f5074ef0f1846fc1ed7d052052c353ac41685c24ee05209",
+    "result": "05ecf659c6c7028a3b9853ca41aff350ab7f92e6424df75bd4c739753f92af46",
+    "edits": [
+      [
+        90,
+        1,
+        [
+          "    have hopen : IsOpen {z : ℂ | 1 < z.re} := isOpen_lt continuous_const Complex.continuous_re\n",
+          "    filter_upwards [hopen.mem_nhds hw] with s hs\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/PerronHorizontalSegmentBound.lean": {
+    "source": "f4f241c7572c21371121e15a3f157fd15edac2e60899e75e9ac1b7fae5759b8e",
+    "result": "de4a2de073021a0896be80c5343edba2b454bb403bcc78fcbbe20ff7dd4d7e47"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/Positivity.lean": {
+    "source": "5718d75529d92af95bef71db6678aeea72814d22bbd38c2877ece12167ef5232",
+    "result": "1ce597029ae7aa325037f05e5b6a4b17991ffcbfa81aa151dff570ca562700e9"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/PsiChiBoundOf.lean": {
+    "source": "3ae1a3f41eb86a3118fe8736215ad488c816c5aefc7863346be2c1bd479335a8",
+    "result": "647ac93c68649e094392059aa7a22c5f80bcdb9cac222614227adaca91c0a4aa"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/RealLargeTOf.lean": {
+    "source": "b9ffb0c3b1fd7340d5141130e875fc44aa22d9ee734deb62b777f13f4fe560f6",
+    "result": "074b553709f9a9fccf22a622b982efbdcc3c546badff26fabd63f6844103afca"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/RealSmallTOf.lean": {
+    "source": "f8da40bafd5a70f8ae0b29e2f5bfc0f652ea5a4d093c9d88d5f3b87410f2fd60",
+    "result": "524bcb4fc9e35e63dfa7092b678ed638560111e743e4746b59eb5b62bcc8ea27"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/RectShiftChi.lean": {
+    "source": "ee73a0e7c6eaee9407e93e03a2539838ba92e7f48207ad6c778a72441bca901e",
+    "result": "b577d598fd5ba14899de768df11b3906144674c6370a8bfb841d288537f00876"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SameCharacterLFunctionOne.lean": {
+    "source": "d9a3ee3f136fee86025143198e26355849f76fbfc4e14b03187c136ebc9eaf05",
+    "result": "c227331b25edca73eb7e77f42b05ff27dbec646d08046c7bdf5c527d6b7f6808",
+    "edits": [
+      [
+        70,
+        1,
+        [
+          "  refine Finset.prod_le_prod₀ (fun p _ => norm_nonneg _) fun p _ => ?_\n"
+        ]
+      ],
+      [
+        79,
+        1,
+        [
+          "  refine Finset.prod_le_prod₀ (fun p hp => ?_) fun p hp => ?_\n"
+        ]
+      ],
+      [
+        91,
+        1,
+        [
+          "  refine Finset.prod_le_one₀ (fun p hp => ?_) fun p hp => ?_\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SiegelBoundSameCharacter.lean": {
+    "source": "ee9b81306c3fa8e1d62841e38bfac8422105c351ce6a724cf8755198469220f2",
+    "result": "fd6e1b5fc8f26c6cb21cf2ba0875b70259e38a299f003cca57e4b5f6077151e0"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SiegelOf.lean": {
+    "source": "6b852f9d409c525dd3642c03196596c65028c99699358fb586c8db03a69c5d7f",
+    "result": "77f1ac1427418fe893ca0510b3823c162d7c9d2193039adb8e6979e6b1b1cec1"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SiegelProductCharacterInequality.lean": {
+    "source": "2564ec7195d0efdb46016a917e3ebdc5aab3cdc1da89e6de3431868967001396",
+    "result": "aff2acfb2139d67bb4792804a20008b35b3bfbc4a323cef68f9c594e45168fa1"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SiegelWalfiszAPOf.lean": {
+    "source": "6c9d86b4f6e6ac26f9b7185cd96260205d8d29373e821544a3586f71df0fb6e3",
+    "result": "af51201e2d53a1cff65101a7ef733c5d5a0b77d3722f49ef239a3f823c316f24"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SiegelWalfiszOf.lean": {
+    "source": "d4244eda1a22c8af2e6a4dea5266f7f6b3cc94f3925251ae9e2f2f4aa6ef3496",
+    "result": "c26f471d043bac33a9a4464085aa9f278c9ffb9c85d1bf4a0ce2c63bacaea78f"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SmoothChiOf.lean": {
+    "source": "64e0f83a3bf1b15de356458690f00ecc5e1bff1673ee8ad54eda9c5cb2681bb0",
+    "result": "4b7b92d4338119df22cd7a8ecfef1f5274b4b033d199945931ac98590165d204"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/SumVonMangoldtNotCoprimeLe.lean": {
+    "source": "522d8f755a2745db1b3524616a8973dd3486f5eedfd08cc0ca8c0e6b1b241788",
+    "result": "a85ae6871e296911d2fd7d949a5743e647db3e7a54b4a54883b939b190e0cd4e"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/TrivLogDeriv.lean": {
+    "source": "9938a23918682cf21b98af2245fa6b2d9e7335473018cf078ab5febbe2046f23",
+    "result": "eae02558c9618594a293ee93bfcd40ce01cc7d45059054f5206678c0cd35c1a2"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/TrivReal.lean": {
+    "source": "2ea90eb4491da1f387ef81fe47bee8797d4f6d322f919ffbfce154ce79ca5374",
+    "result": "67f688b27642e410b5ffdaccd7eeab0a47de9ce3014268580b02aca6e9bfb3f3"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/TwoRealOf.lean": {
+    "source": "7d397352309b90a392799db1eb1cbb634c6629857c92bbbb184484b2cc7c1aa6",
+    "result": "40aeee8d3053be7f0f4ac13c10a3b04e8ed647f448861836c75224e13e109405"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ZFRDirichletOf.lean": {
+    "source": "30aa9819769cf0b4ce4759d434634da1b17f2506dacbe6bf4fcd4915e13f2daf",
+    "result": "3073ac88e6a7608843ad1a565399937e63f21562cdaa465d938f027316570665"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ZetaLogDerivLandauBound.lean": {
+    "source": "43e2cc704b1e7183e78be2a3acb4913915933dce3acd9166172363d808226c8a",
+    "result": "88ae7e06fd67bcbcdd1244c364094194ee602e66a841d02247f809388fcde6d2"
+  },
+  "Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/ZetaNegReal.lean": {
+    "source": "6b29fc58e89d8a88176cb026e97065c898e67f8fce521d3092089b2afa23a3dc",
+    "result": "bc38a6b10fe8d6f17c60a156ac5baecbd9d892e27c402223d40fc7a7ef8f906b"
+  },
+  "Formalism/LandauZeroFreeBounds/FinalSiegel.lean": {
+    "source": "46a0e1a216bec84d67a8c146ec67144250d3aec06320637f39a8721f87f4fca9",
+    "result": "1aa0a908ec4e5087e2b9027c8750d567eb6682c974b2d0a866ecfe209fcba260"
   },
   "Formalism/LandauZeroFreeBounds/LogDerivRegionChiOf.lean": {
     "source": "8f77b0e113aa4684c5e2af1e4b57edbc9af14ca8da8316b5b35de35f994368b4",
     "result": "b6bfdf5ec3a8a1e4fa96e9e4f1a8365f6b1def8e02d562e8d27482f0314efff9"
   },
+  "Formalism/LandauZeroFreeBounds/NoZeroComplex.lean": {
+    "source": "664bf11a6a1cdff0f6da8b3967eaab00bec6e3320a54a12b89a676a51243ef30",
+    "result": "f7e4928119569ecd6500be1aae841c7f1d9344c7ce74586e82ac2110f842f06c"
+  },
   "Formalism/LandauZeroFreeBounds/NoZeroComplexOf.lean": {
     "source": "9c6b397b521792d5ff504c2ae0c5df4d6a02e2c18b71d6ed0d208e750ab75882",
     "result": "5ebd099b50bfb414a3e529f11b9e8f3eaae69b1b2ffd97feb04460def5b81358"
   },
+  "Formalism/LandauZeroFreeBounds/SameCharacterLFunctionOne.lean": {
+    "source": "c1d20b89e5d1cdce5a8e2537ca6521b6474b4fca96b7a141cfce383739ad0103",
+    "result": "dcfef109744fcd6a71c21a90484422f821eb35dd2b5033400984feb39d9323c3"
+  },
   "Formalism/LandauZeroFreeBounds/SiegelWalfiszAP.lean": {
     "source": "ffc6cbe11bad1af708baf3fd708b07343b06f7d5a13fab31a4dd9ea388364192",
     "result": "66ee841d539ba49fe4accacfa24274c0c175f67d22cc1295522950cc67b51928"
+  },
+  "Formalism/LandauZeroFreeBounds/SiegelWalfiszAPOfSiegelLower.lean": {
+    "source": "faeccb13628f11e4327ec707baff22a530acacacce9b88d0d67e02ee19a5159a",
+    "result": "ea84ae255a8d8ab2f6f50a8260eb4a3749fa3e59f58e0a2b15893f576688c5ee"
   },
   "Formalism/LandauZeroFreeBounds/Statement.lean": {
     "source": "5cd1f4d8ad1fac62aca7a5ea5fe5e64b35fe4ffe513b76cd34d340445ff12cb6",
@@ -447,6 +1491,14 @@
     "source": "8dbd66a4578ec0180ac816983bab473eacfed70d8d43c8bf2299a4f7fe32a7c1",
     "result": "a8219691f6160a281ff39ab0714ec1ffeb61f140ec1a03e49574391ea94d5226"
   },
+  "Formalism/ZeroFreeRegion/FinalZFR.lean": {
+    "source": "ab03b36b98e69b38ed505423667b5378960cac012ae46a252b91b6b0d4556723",
+    "result": "7b8905dbf1f3bbc612b23326bbe872d72f5df3e19d63777090669512638fb537"
+  },
+  "Formalism/ZeroFreeRegion/LogDerivRegion.lean": {
+    "source": "f5f078c0f77ec83086445802be74cbe78ebcddc623c6455a14a0417ea71f4487",
+    "result": "af9165391e047d68d9c16a4d7e2461165fc7ba3e34013b2b36897e9c7db6ff69"
+  },
   "Formalism/ZeroFreeRegion/SmallHeightLogDeriv.lean": {
     "source": "e7365d4e4f5d41c2112998a82038afb454e31454ffb65b75721a424488999cc1",
     "result": "4cae37696db5ac574836ab9650992a2ac233e6f4fa5ce0b96cb783ea79a77dd5"
@@ -455,9 +1507,25 @@
     "source": "493eb881ee2f3ca5d041c2326fcdac11634d91e28c64dabc492e731c4745d785",
     "result": "cae711644870e7625fecac71152ff64d6588342e299f1c5666bb6b3cb012c21c"
   },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/AbsZetaPrimeSumErrorLeOfLarge.lean": {
+    "source": "2a82d8ebf1f5b7fb496f7e5d684079c90e70f8af6d0d9ae055058c65d770453b",
+    "result": "12cd93203247796634b0496be7f505832dc5832d042637a9c408c0322acac654"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/AbsZetaPrimeSumErrorLeOfOneLe.lean": {
+    "source": "0332560f840d26a198986392515b2bdfeaf80669456d186e6b51a58dd04f4f9d",
+    "result": "ac2076b37bb8c24797f97cf269e0bc7f81b29baf01fb7cd018862b5e4d225c2d"
+  },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/DzDifferentiableOn.lean": {
     "source": "4a0699732db0ddcdd91537ee58fae61bdc228052258f50cd35460c435a756827",
     "result": "0f130372346ffdc628db33560aab3734cef096d1ec72bb1440ace97bebb51d82"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/GzPNTOf.lean": {
+    "source": "034e4ab091d3dee68a2e996a73804c684d70afef333682d295d64338566a8f1e",
+    "result": "4c63269e532da76ccacd1f4c6f80df121fe879175c4814ab7a6075345e8c67d7"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/IntegralEqIntervalIntegralAddCompl.lean": {
+    "source": "a9c1298ddc283888b96f68c364a3642d775c2dd27922cc37b2cd0379af11fdd4",
+    "result": "e5f45b37cd59c6cb5cf6ba7f5dcab92b0456f85e208575e351167e582385ad1e"
   },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LandauLocalOf.lean": {
     "source": "69e193fea77869a85e01187503d43df9e3b1fef42512e2a5c33d3d82be26e36a",
@@ -479,9 +1547,25 @@
       ]
     ]
   },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LaurentAtOne.lean": {
+    "source": "4b03384a60cac24dcecadf8bdad15c673ef435a9666f6423defbdc617d1fcba5",
+    "result": "bcc1fdcd9b06c8c999e9322541fc30e74a52452c37edfb8ba5e98b75404cfcef"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LdrInvSubOneLe.lean": {
+    "source": "7d7b3369f169aaeee8ef0292fe1e80a9c6215d893da16f33ccc566b71d72cd0a",
+    "result": "f8e97c325fc4a5dc5d2a49f0c46604cc4653383b601492acbf82dcdbd86c6b78"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LdrMid.lean": {
+    "source": "798528982575c459367f3713637886a27534de2163022baa35c01566d0e067b8",
+    "result": "a9f4ca4e2ab7f55777316d10f39b3687feb1ad851bd1f297cd480c1593b04332"
+  },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LogDerivBound.lean": {
     "source": "31607eeeb241b21f7b7c906f696ad2d8ab8e2b6ed1601ebf5758596e209d3924",
     "result": "7d2756074a9d046bc01573ddb2fd04a3f1cdc256b71b11eab13f773fbe1ec290"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LogDerivRegionOf.lean": {
+    "source": "6f2fa00572e7e3b947aa3ce5f5b86734a0421b01b53c53be4a84bb1aa6b9f932",
+    "result": "3e3fd1079c175b549f1cfe1dedb295d830fa682b258edc8998d37f6125935c9a"
   },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/LogDerivRight.lean": {
     "source": "eef7a9d5e7e1ed4bb1f99d100e9161054c9b7fe6c8265b35b61ac0c596077190",
@@ -491,17 +1575,62 @@
     "source": "6db6866c4f9995a0670e02331299149db2b66484a3f92c422638c8d75608c4ec",
     "result": "437530ee11c733218c52c8bb57f5101c2a2865e7046a2712a5e1f6f1ed358571"
   },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/NormIntegralComplLe.lean": {
+    "source": "8808f6606f5bd0c25f6398040263692b0ec7775cbe93382d87ed608a99a21226",
+    "result": "99a98e833031f8789b32f3a1cb124d90d34f2e996b449fac063cc7f1e2b8d524"
+  },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/NormLogDerivLeLamF.lean": {
     "source": "f923e81d87bc69edf0906d87f671a971bfd8e9bc9051f1fee16212b575a741cf",
     "result": "3f50d019020bf219ef348aea94348bf10ce8d8efd8a92ad01436f62cd2c1300e"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/Perron.lean": {
+    "source": "3bebab1960873ccd20570dd1153e6ca0b0a18b70f762da0ff6ae91724ec59efa",
+    "result": "2aa5534a2f41248bf93ca91113412d0cf34ab550c42340d0874e923feb20198b",
+    "edits": [
+      [
+        102,
+        1,
+        [
+          "    Complex.continuous_ofReal.comp (continuous_finsetSum _ fun n _ =>\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/RectDoublePole.lean": {
+    "source": "7aee32b7a4c8ec91845ca1e03d5837f1c062bba1101df7ed6a8563533dc56e26",
+    "result": "2797b9c76857ce95ddf8c550ce2b7eb703949903a3814ada91a7560f75cb79ab"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/RectShiftOf.lean": {
+    "source": "4d9969c6d6c1fc5b3e727b605a341deb5ec42c2f09102a937dc6c07e9ec29c82",
+    "result": "4f05f1f8f2af2007ddb6e41a907c47e6e01e3b4ad7ee295bb904a684836b2739"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/RiemannZetaNeZeroOfMemRectangle.lean": {
+    "source": "b8b983b8f821ff12e8f3dcfa97a7f2f16e4b08f3616ad4ca79aa21a6586237bf",
+    "result": "ff6f54b101f12928608bb33e8f71de59d5ad276335a9dee16e5bf3075f18405e"
   },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/RiemannZetaOneEqOneSubOfRePos.lean": {
     "source": "8b209c2a6ba51a44e68050de04b9ab23ad667350deaa0a0d8221f4c3ec7abfa4",
     "result": "b27feb554a32b15cd56a0ea6e382cf124525278a51056ec2fe7b8ee380992449"
   },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/SmallHeight.lean": {
+    "source": "bfe3b2ba37422b6a3c31d08b2ffc7f70301265b250176062e48defe6958f74d3",
+    "result": "51b1f48ad3239bfcdf00bb3455ff5ebf3119d72e6569570346e0bc83aaca2ab1"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/SmallHeightLogDeriv.lean": {
+    "source": "829ff3f6ea5be6d69641c78eaa171016ddc36df8fe76b5aef4c383c618084f25",
+    "result": "2bb975c6254e2ea06b35929d2447bd992e3a0f5de0bb7c21ef9b7dd0db25364d"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ThreeFourOne.lean": {
+    "source": "0a3b0947d360c2ffdf3b231ea837181641a467bd8fce6d6506294849cde566ff",
+    "result": "d4843abf62e3a51929ca0ee09e7e20115c655d1108a72605bb37ef8fd48cea2c"
+  },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZeroFactor.lean": {
     "source": "9fca8780e5bfeef3bf3a851c95396a9608bc0a823b46d305b816988581ddf2e0",
     "result": "d9b1904b3ceb5d23e973a7486de342dc8abeb300edeb97af4e0284cf73b3df0c"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZeroFreeOf.lean": {
+    "source": "bdd1c61b68caf268622748a1713e536ab91699ef10d3c7acda4aebba399f7d47",
+    "result": "6b590f881e9c13de072eef35b7d90fc34966395aae18592aa0a51002eb4585c5"
   },
   "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZetaGrowth.lean": {
     "source": "8c778748601e610275726fffe9ee67c768e82e4f970961a2ecfd67c906ba00dc",
@@ -511,6 +1640,35 @@
     "source": "952d891c2fdf5ab9212cc8cec5b259ec4042d6a665fc3bca0ec06697e39ff9ee",
     "result": "33ab31d263d8254d1b6bc488301ca2b9f2badb040a9fc2f6e056758127633ee0"
   },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZfoGrowthBall.lean": {
+    "source": "889d49df8ed2d4e5ee902e2980ef068939c1496af3e99f3839b77de010ae3eeb",
+    "result": "fde0f6a19c25cce760143d28729cd210d0cd757de5b04fb4f5fa3d60b908aed1"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZfoNegReLeNorm.lean": {
+    "source": "ddffde5e312856ba6e0812853bdc865f29fcf9095d7e7d811f0d53a323720ba6",
+    "result": "f0b277d4942ae6df4a7d02a7f79593dd4fb0df031667e527c8b6e6f1f3e57e91"
+  },
+  "Formalism/ZeroFreeRegion/ZetaLogDerivativeBounds/ZfoTermReNonneg.lean": {
+    "source": "575be16b1e36e18112cbd331822f1e51fe9c0bda16b387c1646a452f1d61a62c",
+    "result": "a991e2350ad2632400028d07f8ccde5c1543ab1e5d0523f8bc17cf203dae2a8c"
+  },
+  "Formalism/ZetaNonvanishing/MellinSAux.lean": {
+    "source": "0cacb10e18ef0fd1cab68be9ae10d24d39d10794885c04ed8b090eaac16529df",
+    "result": "510781ad2ed95ee8d19ef99c7264d8b3389a11e2e013858d7ea3ccff64fd0caa",
+    "edits": [
+      [
+        147,
+        1,
+        [
+          "    AEMeasurable.tsum hm\n"
+        ]
+      ]
+    ]
+  },
+  "Formalism/ZetaNonvanishing/MellinSgen.lean": {
+    "source": "556deef175e46fec4f7e9966d23040822a3664f02b441d0de4643267ac1c5e53",
+    "result": "e17bcdffe6fd0980dd5224d4855e70a7d0b35d64c485197f10bbea30fd57f737"
+  },
   "Formalism/ZetaNonvanishingChebyshevWeights.lean": {
     "source": "33f02f0a9087db6afe706c46a634b6b62ace5e38fc9e6d545065395cc93cff96",
     "result": "82233182996d87c4041a08d9c23123a66eaf3b800dd3c8aee90cb0a3aa8ab426"
@@ -518,5 +1676,9 @@
   "Formalism/ZetaNonvanishingGeneralWeights.lean": {
     "source": "575de9dabb38e714e34ad0b374cbcde69c0f85e887f832c8830b26caa4fc2791",
     "result": "1c4d3a49722dcad9435d1257be94d1cf8e4491f06d8489cee2e12176c06e2840"
+  },
+  "Formalism/ZetaRealNonvanish.lean": {
+    "source": "f4290566b947c7aa455387840922ede116ab0a85d6882e96796f494c4037c515",
+    "result": "324fe40a341b0f1d462d35f77f72e8d8911dd89657942441bf6a8f47abb1881e"
   }
 }
