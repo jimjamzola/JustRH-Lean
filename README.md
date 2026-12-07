@@ -36,4 +36,4 @@ The preparation script reconstructs 293 modules and one extract from the [Alpög
 | §5. Excess at one shift | [OneShift.lean](JustRHLean/OneShift.lean) |
 | §6. One-shift arithmetic hypothesis and the deduction of RH | [ArithmeticBound.lean](JustRHLean/ArithmeticBound.lean) |
 
-Hypothesis 6.1 requires the arithmetic excess bound for the same primes that satisfy the two window estimates. Theorem 6.2 takes Hypothesis 6.1 as its sole premise. The [longer manuscript](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/tree/main/JustRH) describes the arithmetic construction.
+Hypothesis 6.1 requires the arithmetic excess bound for the same primes that satisfy the two window estimates. Theorem 6.2 takes Hypothesis 6.1 as its sole premise. In Paper 2 we aim to prove Hypothesis 6.1 by completing the arithmetic construction we began in [Part II of *On Alpöge’s Proof of the Riemann Hypothesis*](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/JustRH/main.pdf).
