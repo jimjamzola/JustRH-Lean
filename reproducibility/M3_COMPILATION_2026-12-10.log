@@ -1,0 +1,109 @@
+# Excerpt from the author-provided terminal transcript: final incremental two-worker compilation.
+# Earlier setup and failed attempts are described in BUILD_NOTES.md.
+Checking: JustRHLean.RealTwist
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.DHFinish2Of
+PASS [1/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.DHFinish2Of
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.DyadicSizeLePowTwelveSecond
+PASS [2/53]: JustRHLean.RealTwist
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.OneLeLogOfThreeLe
+PASS [3/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.OneLeLogOfThreeLe
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHCauchy
+PASS [4/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.DyadicSizeLePowTwelveSecond
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHFinish
+PASS [5/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHFinish
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.DeuringHeilbronnFinishTuran
+PASS [6/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHCauchy
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyperA
+PASS [7/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyperA
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyperB
+PASS [8/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.DeuringHeilbronnFinishTuran
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqA
+PASS [9/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyperB
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyperC
+PASS [10/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqA
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqB
+PASS [11/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyperC
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyper
+PASS [12/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqB
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqFA
+PASS [13/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqFA
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqF
+PASS [14/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHHyper
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHLocalA
+PASS [15/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHLocalA
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHLocalB
+PASS [16/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHIneqF
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPos
+PASS [17/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPos
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHDom
+PASS [18/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHLocalB
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHLocal
+PASS [19/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHLocal
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrimeA
+PASS [20/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHDom
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensLs
+PASS [21/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrimeA
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrimeC
+PASS [22/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensLs
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.OneSubTwoCpowLower
+PASS [23/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrimeC
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrimeD
+PASS [24/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.OneSubTwoCpowLower
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensPair
+PASS [25/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrimeD
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrime
+PASS [26/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensPair
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensSpace
+PASS [27/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHPrime
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplEdge
+PASS [28/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensSpace
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensBlock
+PASS [29/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplEdge
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplLF
+PASS [30/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDensBlock
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplLoc
+PASS [31/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplLF
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplRect
+PASS [32/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplLoc
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplLocL
+PASS [33/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplLocL
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplBox
+PASS [34/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplRect
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplNeg
+PASS [35/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplBox
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplPick
+PASS [36/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplNeg
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplRectF
+PASS [37/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplPick
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTZSumL
+PASS [38/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTZSumL
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.TuranPowerSumBound
+PASS [39/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplRectF
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplMainB
+PASS [40/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.TuranPowerSumBound
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHB
+PASS [41/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplMainB
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplMain
+PASS [42/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDHB
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.ZeroCountFirst
+PASS [43/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTExplMain
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.ZeroDetectionSecond
+PASS [44/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.ZeroCountFirst
+PASS [45/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.ZeroDetectionSecond
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.SecondBlockCount
+PASS [46/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.SecondBlockCount
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDens
+PASS [47/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTDens
+Checking: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTFinal
+PASS [48/53]: JustRHLean.Upstream.Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.PNTFinal
+Checking: JustRHLean.Stage1
+Checking: JustRHLean.Stage2
+PASS [49/53]: JustRHLean.Stage2
+PASS [50/53]: JustRHLean.Stage1
+Checking: JustRHLean.StageClosed
+PASS [51/53]: JustRHLean.StageClosed
+Checking: JustRHLean.FieldWindow
+PASS [52/53]: JustRHLean.FieldWindow
+Checking: JustRHLean
+PASS [53/53]: JustRHLean
+BUILD COMPLETE. AUDITING PAPER 1.

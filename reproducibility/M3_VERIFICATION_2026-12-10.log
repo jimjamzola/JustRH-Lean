@@ -1,0 +1,10 @@
+# Transcription of author-provided terminal output; not a new execution.
+# Commands (from the pinned checkout):
+# date; git rev-parse HEAD; git status --short; lean --version;
+# sysctl -n hw.memsize; lake env lean CheckPaper1.lean; echo "Audit exit code: $?"
+# git status --short emitted no output. Hardware identified by author as Apple M3.
+Thu Dec 10 09:46:00 MST 2026
+a2961ca27047a5af607afc42a85296b28f3496ce
+Lean (version 4.37.0-rc2, arm64-apple-darwin24.6.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+17179869184
+Audit exit code: 0
