@@ -1,6 +1,6 @@
 # Reproducing the Paper 1 formal audit
 
-**Reference experiment:** December 10, 2026. **Status:** author-verified incremental recovery; clean alternative build and independent replication pending.
+**Reference experiment:** December 10, 2026. **Status:** author-verified incremental recovery, then an independent clean build from a fresh clone by Charan Nadiminti on an Apple M1 with 16 GiB ([report](NADIMINTI_REPORT_2026-12-10.md)).
 
 ## Pinned artifact and scope
 
@@ -63,9 +63,9 @@ python3 "$VERIFY_SCRIPT"
 echo "Script exit code: $?"
 ```
 
-The script constructs a project-module import graph using a simple parser, schedules ready modules with two workers and invokes `lake env lean -o` per module. It skips existing `.olean` files and saves individual module logs under `/tmp/justrh-parallel`. Preserve those logs before retrying or rebooting. Run only one instance at a time. If memory pressure is severe, stop and document the failure; a one-worker adaptation is a reasonable experiment but was not the final reference run.
+The script constructs a project-module import graph using a simple parser, schedules ready modules with two workers and invokes `lake env lean -o` per module, passing the `[leanOptions]` of `lakefile.toml` as `-D` flags. It skips existing `.olean` files and saves individual module logs under `/tmp/justrh-parallel`. Preserve those logs before retrying or rebooting. Run only one instance at a time. If memory pressure is severe, stop and document the failure; a one-worker adaptation is a reasonable experiment but was not the final reference run.
 
-The script is the reference prototype extracted from the successful transcript (with a shebang and explanatory comments). It is not a general replacement for Lake, does not build every Lake artifact type, and is not a validated cache-integrity checker. The script's import parsing and existence-only artifact reuse are limitations. If a run was interrupted, do not blindly trust partial outputs; use a clean checkout or recompile uncertain artifacts and affected dependents. A clean alternative build has not yet been demonstrated. See [build notes](BUILD_NOTES.md).
+The script is the reference prototype extracted from the successful transcript (with a shebang and explanatory comments). It is not a general replacement for Lake, does not build every Lake artifact type, and is not a validated cache-integrity checker. The script's import parsing and existence-only artifact reuse are limitations. If a run was interrupted, do not blindly trust partial outputs; use a clean checkout or recompile uncertain artifacts and affected dependents. Charan Nadiminti demonstrated a clean alternative build from a fresh clone on December 10, 2026, after adding the lakefile options ([report](NADIMINTI_REPORT_2026-12-10.md)). See [build notes](BUILD_NOTES.md).
 
 ## 4. Audit the pinned statements and axioms
 

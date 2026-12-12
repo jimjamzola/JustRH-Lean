@@ -19,21 +19,32 @@ lake build
 lake env lean CheckPaper1.lean
 ~~~
 
+On a laptop with 16 GiB of memory, use the procedure in the next section in place of `lake build`.
+
 The project pins Lean 4.37.0-rc2 and Mathlib revision 0c200c9b. The last command checks the type of Theorem 6.2 and the axioms of the proofs of all 13 numbered results. Each proof uses only `propext`, `Classical.choice` and `Quot.sound`. A successful check exits with status zero.
 
 The preparation script reconstructs 293 modules and one extract from the [Alpöge–Claude archive at revision 40e56bab](https://github.com/leanprover-community/riemann-hypothesis/tree/40e56bab026552e089d7afcfeff08d2defb9c005). The proofs use the archive’s truncated explicit formula, zero counts, mean-square estimates for character sums and zero-free regions for Dirichlet characters. The script adjusts imports, heartbeat limits and proofs for this Mathlib version and checks the SHA-256 of every original and adapted file. If you already have the upstream sources, pass the directory containing Formalism to the script's --source option.
 
 ## Laptop-scale verification of Paper 1
 
-Paper 1, *An Arithmetic Criterion for the Riemann Hypothesis*, refers to the Lean revision [`a2961ca`](https://github.com/jimjamzola/JustRH-Lean/tree/a2961ca27047a5af607afc42a85296b28f3496ce). On December 10, 2026, the author completed compilation and successfully ran `CheckPaper1.lean` at that revision on an Apple M3 Mac with 16 GiB of RAM. The standard `lake build` encountered a stack overflow; a two-worker direct-Lean workaround completed the existing incremental build.
+Paper 1 refers to the Lean revision [`a2961ca`](https://github.com/jimjamzola/JustRH-Lean/tree/a2961ca27047a5af607afc42a85296b28f3496ce). On December 10, 2026, Charan Nadiminti reproduced the verification independently from a fresh clone of that revision on a MacBook Air with an Apple M1 chip and 16 GiB of memory. All 336 modules compiled in about 29 minutes with two workers, the largest Lean process used about 3.6 GiB without swapping, and `lake env lean CheckPaper1.lean` returned exit code 0 with a clean working tree. The author had earlier completed an incremental build on an Apple M3 Mac with 16 GiB.
 
-- [Verification protocol](reproducibility/REPRODUCIBILITY.md)
-- [Build observations and limitations](reproducibility/BUILD_NOTES.md)
+On these machines, plain `lake build` stops with a stack overflow in `JustRHLean/MeanSquareCutoff.lean`, so we compile the modules directly with [`scripts/verify_laptop.py`](scripts/verify_laptop.py). The script passes the `[leanOptions]` of `lakefile.toml` to Lean as `-D` flags, because `lake env lean` does not apply them and `JustRHLean.Weights` needs `maxSynthPendingDepth = 3`. Charan Nadiminti found this problem and its fix. From a fresh clone at the pinned revision, run
+
+~~~sh
+python3 scripts/prepare_upstream.py
+lake exe cache get
+python3 scripts/verify_laptop.py
+echo $?
+~~~
+
+Allow about 30 minutes, 4 GiB of memory per Lean process and 30 to 40 GB of free disk. The script ends with the audit in `CheckPaper1.lean`, which prints nothing on success, so check that the exit status is 0. The script treats any existing `.olean` file as finished. After a failed or interrupted run, delete the `.olean` files of the failing module and of the modules that import it, or start again from a fresh clone. If you use Lake, run `lake build --log-level=error`, since the default log repeats warnings until it reaches several gigabytes. The tested runs passed the four options explicitly, and the script now reads the same four options from `lakefile.toml`.
+
+- [Independent reproduction report](reproducibility/NADIMINTI_REPORT_2026-12-10.md) and its [clean-run record](reproducibility/NADIMINTI_VERIFICATION_CLEAN_2026-12-10.log)
+- [Verification protocol](reproducibility/REPRODUCIBILITY.md) and [build notes](reproducibility/BUILD_NOTES.md)
 - [Author's verification record](reproducibility/M3_VERIFICATION_2026-12-10.log)
-- [Compilation transcript excerpt](reproducibility/M3_COMPILATION_2026-12-10.log)
-- [Independent replication protocol](reproducibility/INDEPENDENT_VERIFICATION.md)
 
-The alternative procedure is supplied as [`scripts/verify_laptop.py`](scripts/verify_laptop.py). It has succeeded as an incremental recovery method; a clean end-to-end build using only this script and an independent successful replication are not yet established. The final audit checks 15 declarations covering the 13 numbered results and two explicit signatures. The final RH implication assumes Hypothesis 6.1 (`JustRH.OneShiftArithmetic`); it is not an unconditional proof of RH.
+The final audit checks 15 declarations covering the 13 numbered results and two explicit signatures. The final RH implication assumes Hypothesis 6.1 (`JustRH.OneShiftArithmetic`); it is not an unconditional proof of RH.
 
 ## Manuscript results
 

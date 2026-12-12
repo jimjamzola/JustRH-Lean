@@ -21,3 +21,7 @@
 ## Next experiment
 
 Run the alternative script from a fresh pinned clone after dependency preparation, without first compiling project modules through Lake. Record environment overrides, total and per-stage runtime, memory, swap, any artifact reuse, final exit code and Git status. Publish the outcome even if unsuccessful. Independently reproduce on another machine before claiming independent replication. Keep mathematical sources and the original checker unchanged.
+
+## Update: independent clean build
+
+Charan Nadiminti carried out this experiment on December 10, 2026, on a MacBook Air with an Apple M1 chip and 16 GiB of memory. The original script failed on a fresh clone at `JustRHLean.Weights` (module 254 of 336), because `lake env lean -o` does not apply the `[leanOptions]` of `lakefile.toml`, and `Weights.lean` needs `maxSynthPendingDepth = 3`. With the four options passed as `-D` flags, a clean run from a second fresh clone compiled 336 of 336 modules in 1753.6 s, the largest process peaked at 3.56 GiB with no swapping, and the audit returned exit code 0 with a clean working tree. See his [report](NADIMINTI_REPORT_2026-12-10.md) and [clean-run record](NADIMINTI_VERIFICATION_CLEAN_2026-12-10.log). `scripts/verify_laptop.py` now reads these options from `lakefile.toml`.

@@ -3,6 +3,8 @@
 **Protocol for an independent investigator and their coding agent**  
 **Reference verification:** December 10, 2026
 
+> **Completed.** Charan Nadiminti carried out this protocol on December 10, 2026 ([report](NADIMINTI_REPORT_2026-12-10.md)). The inline script below omits the `[leanOptions]` of `lakefile.toml` and fails on a fresh clone at `JustRHLean.Weights`. Use [`scripts/verify_laptop.py`](../scripts/verify_laptop.py), which passes them.
+
 ## Objective
 
 Independently reproduce the formal verification of Paper 1, *An Arithmetic Criterion for the Riemann Hypothesis*, on ordinary consumer hardware (for example, an Apple M1 Mac with 16 GB RAM). This is a reproducibility task, not a mathematical proof-development task.
